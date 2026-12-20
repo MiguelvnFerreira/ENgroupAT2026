@@ -321,3 +321,14 @@ Conti, M.E. & Cecchetti, G. (2001) Biological monitoring: lichens as bioindicato
 Llop, E., Pinho, P., Matos, P., Pereira, M.J. & Branquinho, C. (2012) The use of lichen functional groups as indicators of air quality in a Mediterranean urban environment. Ecological Indicators, **13**, 215–221. 
 
 Nascimbene, J., Di Musciano, M. & Gheza, G. (2025) Resampling epiphytic lichens in coniferous forests of the Southern Alps: Veteran trees promote compositional stability. Perspectives in Plant Ecology, Evolution and Systematics, **69**, 125904.
+
+Baillie, M., Cessie, S. le, Schmidt, C.O., Lusa, L. & Huebner, M. and. (2022). Ten simple rules for initial data analysis. PLOS Computational Biology, 18, e1009819.
+
+Broman, K.W. & Woo, K.H. (2017). Data organization in spreadsheets. The American Statistician, 72, 2–10.
+
+Popovic, G., Mason, T.J., Drobniak, S.M., Marques, T.A., Potts, J., Joo, R., Altwegg, R., Burns, C.C.I., McCarthy, M.A., Johnston, A., Nakagawa, S., McMillan, L., Devarajan, K., Taggart, P.L., Wunderlich, A., Mair, M., Martínez‐Lanfranco, J.A., Lagisz, M. & Pottier, P. (2024). Four principles for improved statistical ecology. Methods in Ecology and Evolution, 15, 266–281.
+
+Zuur, A.F. & Ieno, E.N. (2016). A protocol for conducting and presenting results of regression-type analyses. Methods in Ecology and Evolution, 7, 636–645. Retrieved from http://dx.doi.org/10.1111/2041-210X.12577
+
+Zuur, A.F., Ieno, E.N. & Elphick, C.S. (2009). A protocol for data exploration to avoid common statistical problems. Methods in Ecology & Evolution, 1, 3–14.
+
