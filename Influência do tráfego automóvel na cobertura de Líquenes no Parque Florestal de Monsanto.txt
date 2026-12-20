@@ -1,0 +1,33 @@
+Influência do tráfego automóvel na cobertura de Líquenes no Parque Florestal de Monsanto
+
+Avaliar a influência do tráfego automóvel na cobertura de líquenes 
+
+Alexandra Duarte 19069, Miguel Ferreira 63465, Simão Lobo 61625 
+
+Parque Florestal de Monsanto
+
+Vinte e nove e trinta de Outubro, e seis e treze de novembro de dois mil e vinte e seis 
+
+ID, Altura_cm, Exposição, Quadrículas, Cobertura, Foliaceo, Crostoso, Fruticuloso, Musgo, Arvore
+
+ID – Identificador numérico de cada amostra (1 a 100)
+
+Altura_cm - Altura da amostragem no tronco da árvore, medida em centímetros(cm)
+
+Exposição - Localização da árvore relativamente ao tráfego, exposta = próxima da estrada; protegida = afastada da estrada
+
+Quadrículas – Número de quadrículas da grelha (10 x 10 cm, total de 100 quadrículas) com presença de líquenes (contagem de 0 a 100)
+
+Cobertura – Proporção da área da grelha ocupada por líquenes (0,00 a 1,00, calculada como quadrículas/100)
+
+Foliaceo – Presença de líquenes de talo foliaceo (presente, ausente ou NA quando cobertura=0)
+
+Crostoso - Presença de líquenes de talo crostoso (presente, ausente ou NA quando cobertura=0)
+
+Fruticuloso - Presença de líquenes de talo fruticuloso (presente, ausente ou NA quando cobertura=0)
+
+Musgo – Presença de musgo na área da grelhas (S=presença ;N=ausência)
+
+Arvore – género da árvore hospedeira (Pinus sp vs Quercus sp)
+
+100 observações
